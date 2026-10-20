@@ -1,0 +1,20 @@
+measured_at_utc,network,asset,transfer,units,fee_native,native_coin,fee_usd
+2026-10-19 07:07 UTC,XRP Ledger,XRP,XRP payment,base fee 1e-05 XRP x load 1,1e-05,XRP,1.31e-05
+2026-10-19 07:07 UTC,Litecoin,LTC,"LTC payment, next block",1 sat/vB x 141 vB,1.41e-06,LTC,8.46141e-05
+2026-10-19 07:07 UTC,Litecoin,LTC,"LTC payment, within ~1 hour",1 sat/vB x 141 vB,1.41e-06,LTC,8.46141e-05
+2026-10-19 07:07 UTC,Polygon PoS,POL,POL transfer,"21,000 gas at 110.5 gwei",0.002320226627,POL,0.00021580196
+2026-10-19 07:07 UTC,Base,ETH,ETH transfer,"21,000 gas at 0.006 gwei",1.264520291e-07,ETH,0.00030733786
+2026-10-19 07:07 UTC,Solana,SOL,SOL transfer,"5,000 lamports base + median priority 0 µL/CU",5e-06,SOL,0.0005287
+2026-10-19 07:07 UTC,Solana,USDT,USDT token transfer (recipient account exists),same signature fee as SOL,5e-06,SOL,0.0005287
+2026-10-19 07:07 UTC,Polygon PoS,USDT,USDT token transfer,"61,696 gas at 110.5 gwei",0.006816604857,POL,0.0006340056
+2026-10-19 07:07 UTC,Base,USDC,USDC token transfer,"45,415 gas at 0.006 gwei",2.731315714e-07,ETH,0.00066383809
+2026-10-19 07:07 UTC,BNB Smart Chain,BNB,BNB transfer,"21,000 gas at 0.05103 gwei",1.0716552e-06,BNB,0.00077966131
+2026-10-19 07:07 UTC,Arbitrum One,ETH,ETH transfer,"21,000 gas at 0.02001 gwei",4.20126e-07,ETH,0.0010211036
+2026-10-19 07:07 UTC,BNB Smart Chain,USDT,USDT token transfer,"34,802 gas at 0.05103 gwei",1.775987822e-06,BNB,0.0012920844
+2026-10-19 07:07 UTC,Arbitrum One,USDT,USDT token transfer,"44,541 gas at 0.02001 gwei",8.91087246e-07,ETH,0.0021657608
+2026-10-19 07:07 UTC,Ethereum,ETH,ETH transfer,"21,000 gas at 0.04758 gwei",9.99242034e-07,ETH,0.0024286278
+2026-10-19 07:07 UTC,Ethereum,USDT,USDT token transfer,"46,455 gas at 0.04758 gwei",2.210466128e-06,ETH,0.0053724716
+2026-10-19 07:07 UTC,Tron,TRX,TRX transfer (daily free bandwidth used up),~268 B at 1000 sun/B,0.268,TRX,0.088804748
+2026-10-19 07:07 UTC,Bitcoin,BTC,"BTC payment, next block",1 sat/vB x 141 vB,1.41e-06,BTC,0.11677056
+2026-10-19 07:07 UTC,Bitcoin,BTC,"BTC payment, within ~1 hour",1 sat/vB x 141 vB,1.41e-06,BTC,0.11677056
+2026-10-19 07:07 UTC,Tron,USDT,USDT token transfer (no staked energy),"64,285 energy at 100 sun + 345 B bandwidth",6.7735,TRX,2.2444737
